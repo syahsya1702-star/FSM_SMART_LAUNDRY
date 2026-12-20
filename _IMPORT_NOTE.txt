@@ -1,1 +1,0 @@
-Page files retain broad icon/chart imports from the original source to avoid dropping any referenced UI symbols. Unused imports can be cleaned up later.
