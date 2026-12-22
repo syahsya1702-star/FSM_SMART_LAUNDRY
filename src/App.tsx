@@ -62,7 +62,7 @@ import {
 } from 'recharts';
 
 import { IMAGES, INITIAL_MACHINES, INITIAL_USERS, INITIAL_BOOKINGS, INITIAL_PAYMENTS } from './data';
-import { getStatusBadgeStyle } from './utils/getStatusBadgeStyle';
+import { getStatusBadgeStyle } from '../utils/getStatusBadgeStyle';
 import HomePage from './pages/HomePage';
 import StudentUserPage from './pages/StudentPage';
 import AdminDashboardPage from './pages/AdminPage';
